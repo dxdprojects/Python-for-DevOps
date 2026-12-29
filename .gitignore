@@ -1,1 +1,2 @@
-Day 1/Practice/.venv
+*.venv
+*__pycache__
